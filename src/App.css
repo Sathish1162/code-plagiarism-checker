@@ -1,0 +1,100 @@
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.clear-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.loading {
+  text-align: center;
+  margin: 20px;
+}
+
+.fragments {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.fragment {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  background: #f4f6f8;
+}
+
+.fragment h4 {
+  margin-bottom: 15px;
+}
+
+.fragment-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.fragment-grid h5 {
+  margin-bottom: 8px;
+}
+
+.fragment-grid pre {
+  padding: 15px;
+  border-radius: 6px;
+  background: #1e1e1e;
+  color: white;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.fingerprint-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.fingerprint-grid div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 30px;
+  border-radius: 8px;
+  background: #f4f6f8;
+}
+
+.fingerprint-grid strong {
+  font-size: 25px;
+  margin-top: 5px;
+}
+
+.high-risk {
+  font-weight: bold;
+}
+
+.medium-risk {
+  font-weight: bold;
+}
+
+.low-risk {
+  font-weight: bold;
+}
+
+.error {
+  padding: 20px;
+}
+
+@media (max-width: 800px) {
+
+  .fragment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .analysis-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
